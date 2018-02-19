@@ -1,4 +1,4 @@
-Welcome to the ASUMobiCarG06 wiki!
+# Welcome to the ASUMobiCarG06 wiki!
 
 ***
 
@@ -9,3 +9,5 @@ _Meetings were conducted, software needed to develop and create the car has been
 ***
 
 ### Coding & Simulation stage - ##/##/##
+
+***
