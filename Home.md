@@ -12,6 +12,12 @@ _Meetings were conducted, software needed to develop and create the car has been
 ### Coding & Simulation stage
 
 #### 28/2/2018
-_Basic code has been created, Motor Drivers(L298) has been connected to the Arduino Board(Mega 2560)._
+- _Basic code has been created, Motor Drivers(L298) has been connected to the Arduino Board(Mega 2560)._
+
+
+#### 6/3/2018
+- _Basic movement functions has been created_
+- _Ultrasonic sensor has been connected to the board and efficiently calculates the distance of obstacles(front)_
+
 
 ***
